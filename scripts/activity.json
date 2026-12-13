@@ -1,43 +1,6 @@
 {
- "total": 2861,
+ "total": 2863,
  "weeks": [
-  [
-   {
-    "date": "2025-12-07",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-08",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-09",
-    "count": 4,
-    "level": 1
-   },
-   {
-    "date": "2025-12-10",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-11",
-    "count": 0,
-    "level": 0
-   },
-   {
-    "date": "2025-12-12",
-    "count": 1,
-    "level": 1
-   },
-   {
-    "date": "2025-12-13",
-    "count": 1,
-    "level": 1
-   }
-  ],
   [
    {
     "date": "2025-12-14",
@@ -1958,14 +1921,21 @@
    },
    {
     "date": "2026-12-12",
-    "count": 3,
+    "count": 4,
+    "level": 1
+   }
+  ],
+  [
+   {
+    "date": "2026-12-13",
+    "count": 1,
     "level": 1
    }
   ]
  ],
  "streak": {
-  "current": 36,
-  "longest": 36
+  "current": 37,
+  "longest": 37
  },
  "latest": {
   "repo": "platform-migratory-frontend",
@@ -1994,5 +1964,5 @@
    "pct": 0.00821094700206935
   }
  ],
- "fetchedAt": "2026-12-12T22:24:22.999Z"
+ "fetchedAt": "2026-12-13T21:52:28.520Z"
 }
